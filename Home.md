@@ -1,1 +1,1 @@
-[Collection of Media Publications](https://github.com/rms-support-letter/rms-support-letter.github.io/wiki/News-Collection)
+[Collection of Media Publications](https://github.com/rms-support-letter/rms-support-letter.github.io/wiki/Collection-of-Media-Publications)
