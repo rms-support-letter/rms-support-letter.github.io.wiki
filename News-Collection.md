@@ -19,8 +19,11 @@ Examples of medias that doesn't ignore our existence
 
 Examples of independent medias
 
-- Video → [Mob Mentality Threatens The Free Software Movement](https://www.youtube.com/watch?v=Uun2YhnUNGc)
-- Video → [My Thoughts on The Richard Stallman Situation.](https://www.youtube.com/watch?v=FLHxY-QsQkQ)
+- Video → [Mob Mentality Threatens The Free Software Movement - DistroTube](https://www.youtube.com/watch?v=Uun2YhnUNGc)
+- Video → [My Thoughts on The Richard Stallman Situation. - Mental Outlaw](https://www.youtube.com/watch?v=FLHxY-QsQkQ)
+- Video → [RICHARD STALLMAN CANCELLED with ENTIRE FSF BOARD or not - Eli the Computer Guy
+](https://youtu.be/elGmYbcp-xg)
+- Video → [FSF: War Of The Richard Stallman Open Letters - Brodie Robertson | Linux Tips & Tricks](https://odysee.com/@BrodieRobertson:5/fsf-war-of-the-richard-stallman-open:f)
 - [Fight against idiocy; support RMS](https://alirezahayati.com/2021/03/25/fight-against-idiocy-support-rms/)
 
 
