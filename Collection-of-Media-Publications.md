@@ -15,7 +15,7 @@ Examples of medias that are neutral
 Examples of medias that doesn't ignore our existence
 
 - [Free Software Community Condemns Richard Stallman’s Reinstatement to FSF Board of Directors - WordPress Tavern - Sarah Gooding](https://wptavern.com/free-software-community-condemns-richard-stallmans-reinstatement-to-fsf-board-of-directors)
-- https://itwire.com/open-source/pro-stallman-group-issues-open-letter,-wants-him-to-stay-on-fsf-board.html
+- [Pro-Stallman group issues open letter, wants him to stay on FSF board - IT Wire - Sam Varghese](https://itwire.com/open-source/pro-stallman-group-issues-open-letter,-wants-him-to-stay-on-fsf-board.html)
 
 Examples of independent medias
 
