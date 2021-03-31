@@ -6,7 +6,7 @@ Examples of medias supporting us:
 
 Examples of medias that are neutral
 
-- [This Week in Programming: Free Software Can’t Exist without Richard Stallman?](https://thenewstack.io/this-week-in-programming-free-software-cant-exist-without-richard-stallman/)
+- [This Week in Programming: Free Software Can’t Exist without Richard Stallman?](https://thenewstack.io/this-week-in-programming-free-software-cant-exist-without-richard-stallman/ - The New Stack - Mike Melanson)
 - https://lwn.net/Articles/850307/
 - https://news.itsfoss.com/stallman-return-revolt/ (This one digged deep enough that he even know the open letter was written by two GNOME foundation's staffs)
 - https://itwire.com/open-source/suse-joins-open-source-bodies-calling-for-stallman-to-go.html (Digging deep to Debian's mailing list)
