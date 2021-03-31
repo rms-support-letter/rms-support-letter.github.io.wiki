@@ -8,13 +8,13 @@ Examples of medias that are neutral
 
 - [This Week in Programming: Free Software Can’t Exist without Richard Stallman? - The New Stack - Mike Melanson](https://thenewstack.io/this-week-in-programming-free-software-cant-exist-without-richard-stallman/)
 - [A new "board process" at the FSF - LWN.net - corbet](https://lwn.net/Articles/850307/)
-- [Big Story: Open Source Advocates Want to Remove Not Only Stallman but the Entire FSF Board - IT's FOSS](https://news.itsfoss.com/stallman-return-revolt/) (This one digged deep enough that he even know the open letter was written by two GNOME foundation's staffs)
+- [Big Story: Open Source Advocates Want to Remove Not Only Stallman but the Entire FSF Board - IT's FOSS - Abhishek](https://news.itsfoss.com/stallman-return-revolt/) (This one digged deep enough that he even know the open letter was written by two GNOME foundation's staffs)
+- [Organizations Oppose Stallman & FSF but Individual Supports Keep on Pouring in - IT's FOSS - Abhishek](https://news.itsfoss.com/stallman-return-revolt/)
 - [SUSE joins open source bodies calling for Stallman to go - IT Wire - Sam Varghese](https://itwire.com/open-source/suse-joins-open-source-bodies-calling-for-stallman-to-go.html) (Digging deep to Debian's mailing list)
 
 Examples of medias that doesn't ignore our existence
 
-- https://news.itsfoss.com/stallman-return-revolt/
-- https://wptavern.com/free-software-community-condemns-richard-stallmans-reinstatement-to-fsf-board-of-directors
+- [Free Software Community Condemns Richard Stallman’s Reinstatement to FSF Board of Directors - WordPress Tavern - Sarah Gooding](https://wptavern.com/free-software-community-condemns-richard-stallmans-reinstatement-to-fsf-board-of-directors)
 - https://itwire.com/open-source/pro-stallman-group-issues-open-letter,-wants-him-to-stay-on-fsf-board.html
 
 Examples of independent medias
