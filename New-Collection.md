@@ -1,0 +1,39 @@
+Examples of medias supporting us:
+
+- [Pursuing Justice and Freedom](http://techrights.org/2021/03/28/oliva-on-justice-and-freedom/)
+- [A Factual Timeline of Attempts to Pressure the FSF Into Submission](https%3A%2F%2Flinuxreviews.org%2FA_Factual_Timeline_of_Attempts_to_Pressure_the_FSF_Into_Submission_%28Not_to_Promote_Real_Community_and_Freedom%29)
+- [An Open letter in support of Richard M. Stallman" Reaches 2000 Signatories](http://www.tuxmachines.org/node/149252)
+
+Examples of medias that are neural
+
+- [This Week in Programming: Free Software Can’t Exist without Richard Stallman?](https://thenewstack.io/this-week-in-programming-free-software-cant-exist-without-richard-stallman/)
+- https://lwn.net/Articles/850307/
+- https://news.itsfoss.com/stallman-return-revolt/ (This one digged deep enough that he even know the open letter was written by two GNOME foundation's staffs)
+- https://itwire.com/open-source/suse-joins-open-source-bodies-calling-for-stallman-to-go.html (Digging deep to Debian's mailing list)
+
+Examples of medias that doesn't ignore our existence
+
+- https://news.itsfoss.com/stallman-return-revolt/
+- https://wptavern.com/free-software-community-condemns-richard-stallmans-reinstatement-to-fsf-board-of-directors
+- https://itwire.com/open-source/pro-stallman-group-issues-open-letter,-wants-him-to-stay-on-fsf-board.html
+
+Examples of independent medias
+
+- Video → [Mob Mentality Threatens The Free Software Movement](https://www.youtube.com/watch?v=Uun2YhnUNGc)
+- Video → [My Thoughts on The Richard Stallman Situation.](https://www.youtube.com/watch?v=FLHxY-QsQkQ)
+- [Fight against idiocy; support RMS](https://alirezahayati.com/2021/03/25/fight-against-idiocy-support-rms/)
+
+
+Flagged on HN:
+
+    https://news.ycombinator.com/item?id=26568144
+    https://news.ycombinator.com/item?id=26565107
+
+The other one too:
+
+    https://news.ycombinator.com/item?id=26558348
+
+
+https://news.slashdot.org/story/21/03/29/0439234/richard-stallmans-return-denounced-by-the-eff-tor-project-mozilla-and-the-creator-of-rust
+
+https://avilarenata.medium.com/stallman-d824724b0083
