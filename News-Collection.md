@@ -4,7 +4,7 @@ Examples of medias supporting us:
 - [A Factual Timeline of Attempts to Pressure the FSF Into Submission](https%3A%2F%2Flinuxreviews.org%2FA_Factual_Timeline_of_Attempts_to_Pressure_the_FSF_Into_Submission_%28Not_to_Promote_Real_Community_and_Freedom%29)
 - [An Open letter in support of Richard M. Stallman" Reaches 2000 Signatories](http://www.tuxmachines.org/node/149252)
 
-Examples of medias that are neural
+Examples of medias that are neutral
 
 - [This Week in Programming: Free Software Can’t Exist without Richard Stallman?](https://thenewstack.io/this-week-in-programming-free-software-cant-exist-without-richard-stallman/)
 - https://lwn.net/Articles/850307/
