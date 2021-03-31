@@ -1,8 +1,8 @@
 Examples of medias supporting us:
 
 - [Pursuing Justice and Freedom -  Alexandre Oliva](http://techrights.org/2021/03/28/oliva-on-justice-and-freedom/)
-- [A Factual Timeline of Attempts to Pressure the FSF Into Submission](https%3A%2F%2Flinuxreviews.org%2FA_Factual_Timeline_of_Attempts_to_Pressure_the_FSF_Into_Submission_%28Not_to_Promote_Real_Community_and_Freedom%29)
-- [An Open letter in support of Richard M. Stallman" Reaches 2000 Signatories](http://www.tuxmachines.org/node/149252)
+- [A Factual Timeline of Attempts to Pressure the FSF Into Submission - Linuxreviews](https%3A%2F%2Flinuxreviews.org%2FA_Factual_Timeline_of_Attempts_to_Pressure_the_FSF_Into_Submission_%28Not_to_Promote_Real_Community_and_Freedom%29)
+- [An Open letter in support of Richard M. Stallman" Reaches 2000 Signatories - Wai Lin](https://linuxreviews.org/"An_Open_letter_in_support_of_Richard_M._Stallman"_Reaches_2000_Signatories)
 
 Examples of medias that are neutral
 
