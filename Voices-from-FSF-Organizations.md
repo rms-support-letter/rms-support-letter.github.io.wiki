@@ -10,6 +10,10 @@ March 30, 2021
 
 FSF: [Response to defamation, intimidation, and unfair attacks on free thought and speech](https://hostux.social/@fsf/105976265257077966)
 
+March 28, 2021
+
+Alexandre Oliva board member of FSFLA: [pursuing justice and freedom](http://www.fsfla.org/ikiwiki/blogs/lxo/2021-03-28-pursuing-justice-and-freedom.en.html)
+
 March 24, 2021
 
 FSFE: [Statement on Richard Stallman rejoining the FSF board](https://fsfe.org/news/2021/news-20210324-01.en.html)
