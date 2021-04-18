@@ -25,7 +25,12 @@ Examples of independent medias
 ](https://youtu.be/elGmYbcp-xg)
 - Video → [FSF: War Of The Richard Stallman Open Letters - Brodie Robertson | Linux Tips & Tricks](https://odysee.com/@BrodieRobertson:5/fsf-war-of-the-richard-stallman-open:f)
 - [Fight against idiocy; support RMS](https://alirezahayati.com/2021/03/25/fight-against-idiocy-support-rms/)
+- Audio/Video → [Linux Organizations That Join Hate Mobs - Lunduke on Tech - April 6th, 2021](https://odysee.com/@Lunduke:e/LinuxOrgsThatHate:e?r=9RPXtauLAdTus3reqFVNCP43ydHkrnk4)
 
+- Audio/Video → [Taking a stand against hate in the Linux community - Lunduke on Tech - April 8th, 2021](https://odysee.com/@Lunduke:e/TakingAStand:b?r=9RPXtauLAdTus3reqFVNCP43ydHkrnk4)
+- Audio/Video → [On Mob Justice in the Tech Industry - Lunduke on Tech - April 9th, 2021](https://odysee.com/@Lunduke:e/MobJustice:6?r=9RPXtauLAdTus3reqFVNCP43ydHkrnk4)
+- Audio/Video → [Stallman & The FSF Respond To The Mob! - Lunduke on Tech - April 12th, 2021](https://odysee.com/@Lunduke:e/RMSFSFRespondToMob:2?r=9RPXtauLAdTus3reqFVNCP43ydHkrnk4)
+- Audio/Video → [The Linux World is being split in two - Lunduke on Tech - April 15th, 2021](https://odysee.com/@Lunduke:e/LinuxWorldSplitInTwo:d?r=9RPXtauLAdTus3reqFVNCP43ydHkrnk4)
 
 Flagged on HN:
 
